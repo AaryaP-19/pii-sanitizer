@@ -1,0 +1,450 @@
+{
+  "note": "Synthetic PII corpus. Aadhaar values come from UIDAI's 9999-prefix sandbox test range; PAN/GSTIN/ID values are obviously-synthetic patterns. No real person's data.",
+  "documents": [
+    {
+      "file": "01_clean_identity.txt",
+      "planted": [
+        {
+          "type": "AADHAAR",
+          "value": "999999990019",
+          "variant": "canonical, no separators"
+        },
+        {
+          "type": "PAN",
+          "value": "AAAAA0000A",
+          "variant": "canonical"
+        },
+        {
+          "type": "DOB",
+          "value": "01/01/1990",
+          "variant": "canonical slash format"
+        },
+        {
+          "type": "EMAIL",
+          "value": "subject.one@example.invalid",
+          "variant": "canonical"
+        },
+        {
+          "type": "PHONE",
+          "value": "9876543210",
+          "variant": "canonical 10-digit"
+        }
+      ]
+    },
+    {
+      "file": "02_spaced_aadhaar.txt",
+      "planted": [
+        {
+          "type": "AADHAAR",
+          "value": "9999 9999 0019",
+          "variant": "space-separated groups"
+        },
+        {
+          "type": "AADHAAR",
+          "value": "9999 4105 7058",
+          "variant": "space-separated groups"
+        }
+      ]
+    },
+    {
+      "file": "03_dashed_and_tabbed.txt",
+      "planted": [
+        {
+          "type": "AADHAAR",
+          "value": "9999-7165-8847",
+          "variant": "dash-separated after OCR"
+        },
+        {
+          "type": "PAN",
+          "value": "BBBBB1111B",
+          "variant": "extra spaces around the label"
+        },
+        {
+          "type": "GSTIN",
+          "value": "27AAAAA0000A1Z2",
+          "variant": "canonical with computed check digit"
+        }
+      ]
+    },
+    {
+      "file": "04_split_across_lines.txt",
+      "planted": [
+        {
+          "type": "AADHAAR",
+          "value": null,
+          "variant": "value split across a line break"
+        },
+        {
+          "type": "PHONE",
+          "value": "9123456789",
+          "variant": "canonical"
+        }
+      ]
+    },
+    {
+      "file": "05_lowercase_pan.txt",
+      "planted": [
+        {
+          "type": "PAN",
+          "value": "ccccc2222c",
+          "variant": "lower-case"
+        },
+        {
+          "type": "PAN",
+          "value": "ddddd3333d",
+          "variant": "lower-case after a long label"
+        }
+      ]
+    },
+    {
+      "file": "06_banking.txt",
+      "planted": [
+        {
+          "type": "BANK_ACCOUNT",
+          "value": "000123456789",
+          "variant": "leading zeros"
+        },
+        {
+          "type": "IFSC",
+          "value": "HDFC0001234",
+          "variant": "canonical"
+        },
+        {
+          "type": "UPI_ID",
+          "value": "testsubject@okicici",
+          "variant": "canonical"
+        },
+        {
+          "type": "TRANSACTION_ID",
+          "value": "TXN0000000000123",
+          "variant": "canonical"
+        }
+      ]
+    },
+    {
+      "file": "07_cards.txt",
+      "planted": [
+        {
+          "type": "CREDIT_CARD",
+          "value": "4111111111111111",
+          "variant": "test Visa number"
+        },
+        {
+          "type": "CARD_EXPIRY",
+          "value": "12/29",
+          "variant": "canonical"
+        },
+        {
+          "type": "CVV",
+          "value": "CVV: 123",
+          "variant": "labelled CVV"
+        }
+      ]
+    },
+    {
+      "file": "08_card_spaced.txt",
+      "planted": [
+        {
+          "type": "CREDIT_CARD",
+          "value": "4111 1111 1111 1111",
+          "variant": "space-grouped card number"
+        },
+        {
+          "type": "DOB",
+          "value": "01/02/2024",
+          "variant": "date in slash format"
+        }
+      ]
+    },
+    {
+      "file": "09_medical.txt",
+      "planted": [
+        {
+          "type": "PATIENT_ID",
+          "value": "PAT12345",
+          "variant": "canonical"
+        },
+        {
+          "type": "MEDICAL_RECORD",
+          "value": "MRN-2024-5678",
+          "variant": "canonical"
+        },
+        {
+          "type": "BLOOD_GROUP",
+          "value": "O+",
+          "variant": "followed by 've' suffix"
+        },
+        {
+          "type": "DOB",
+          "value": "15/08/1975",
+          "variant": "canonical"
+        }
+      ]
+    },
+    {
+      "file": "10_government_ids.txt",
+      "planted": [
+        {
+          "type": "VOTER_ID",
+          "value": "ABC1234567",
+          "variant": "canonical EPIC format"
+        },
+        {
+          "type": "DRIVING_LICENSE",
+          "value": "DL-0120110012345",
+          "variant": "dashed DL"
+        },
+        {
+          "type": "PASSPORT",
+          "value": "Z1234567",
+          "variant": "canonical"
+        }
+      ]
+    },
+    {
+      "file": "11_employment.txt",
+      "planted": [
+        {
+          "type": "EMPLOYEE_ID",
+          "value": "EMP-2024-0098",
+          "variant": "context-only, no strict pattern"
+        },
+        {
+          "type": "SALARY",
+          "value": "Rs. 8,50,000",
+          "variant": "Indian digit grouping"
+        },
+        {
+          "type": "TAN",
+          "value": "AAAA12345A",
+          "variant": "canonical"
+        }
+      ]
+    },
+    {
+      "file": "12_device_and_network.txt",
+      "planted": [
+        {
+          "type": "IP_ADDRESS",
+          "value": "192.168.10.45",
+          "variant": "canonical"
+        },
+        {
+          "type": "MAC_ADDRESS",
+          "value": "00:1A:2B:3C:4D:5E",
+          "variant": "canonical"
+        },
+        {
+          "type": "IMEI",
+          "value": "490154203237518",
+          "variant": "canonical 15-digit"
+        },
+        {
+          "type": "DEVICE_ID",
+          "value": "android-a1b2c3d4e5",
+          "variant": "canonical"
+        }
+      ]
+    },
+    {
+      "file": "13_biometric.txt",
+      "planted": [
+        {
+          "type": "FINGERPRINT",
+          "value": "fp_hash_0011223344",
+          "variant": "canonical"
+        },
+        {
+          "type": "FACE_TEMPLATE",
+          "value": "face_tmp_aabbccddee",
+          "variant": "canonical"
+        },
+        {
+          "type": "GPS_COORDINATES",
+          "value": "28.6139, 77.2090",
+          "variant": "comma-separated pair"
+        }
+      ]
+    },
+    {
+      "file": "14_insurance_vehicle.txt",
+      "planted": [
+        {
+          "type": "INSURANCE_POLICY",
+          "value": "LIC-123456789",
+          "variant": "canonical"
+        },
+        {
+          "type": "VEHICLE_REG",
+          "value": "MH12AB1234",
+          "variant": "canonical"
+        },
+        {
+          "type": "PIN_CODE",
+          "value": "400001",
+          "variant": "canonical 6-digit"
+        }
+      ]
+    },
+    {
+      "file": "15_dense_adjacent.txt",
+      "planted": [
+        {
+          "type": "AADHAAR",
+          "value": "999900001231",
+          "variant": "immediately followed by another identifier"
+        },
+        {
+          "type": "PAN",
+          "value": "AAAAA0000A",
+          "variant": "adjacent to an Aadhaar"
+        },
+        {
+          "type": "PHONE",
+          "value": "9876543210",
+          "variant": "three phones in a row"
+        },
+        {
+          "type": "EMAIL",
+          "value": "subject@example.invalid",
+          "variant": "adjacent to a phone"
+        },
+        {
+          "type": "PHONE",
+          "value": "9123456789",
+          "variant": "second phone"
+        },
+        {
+          "type": "PHONE",
+          "value": "9988776655",
+          "variant": "third phone"
+        },
+        {
+          "type": "UPI_ID",
+          "value": "testsubject@okaxis",
+          "variant": "adjacent to phones"
+        }
+      ]
+    },
+    {
+      "file": "16_international.txt",
+      "planted": [
+        {
+          "type": "MOBILE_INTL",
+          "value": "+91 9876501234",
+          "variant": "country code with a space"
+        },
+        {
+          "type": "MOBILE_INTL",
+          "value": "+91-9876501235",
+          "variant": "country code with a dash"
+        },
+        {
+          "type": "EMAIL",
+          "value": "overseas.subject@example.invalid",
+          "variant": "canonical"
+        }
+      ]
+    },
+    {
+      "file": "17_context_only.txt",
+      "planted": [
+        {
+          "type": "AADHAAR",
+          "value": "1234 5678 9012",
+          "variant": "invalid checksum, label-only evidence"
+        },
+        {
+          "type": "BANK_ACCOUNT",
+          "value": "44556677",
+          "variant": "short account, label-only evidence"
+        },
+        {
+          "type": "DOB",
+          "value": "14-Feb-1990",
+          "variant": "alphabetic month, label-only evidence"
+        },
+        {
+          "type": "INSURANCE_POLICY",
+          "value": "998877",
+          "variant": "label-only evidence"
+        }
+      ]
+    },
+    {
+      "file": "18_messy_mixed.txt",
+      "planted": [
+        {
+          "type": "AADHAAR",
+          "value": null,
+          "variant": "double spaces between groups"
+        },
+        {
+          "type": "GSTIN",
+          "value": "29ZZZZZ9999Z1Z4",
+          "variant": "padded label"
+        },
+        {
+          "type": "MOBILE_INTL",
+          "value": "+919876543210",
+          "variant": "no separator after country code"
+        },
+        {
+          "type": "BLOOD_GROUP",
+          "value": "AB-",
+          "variant": "negative group with 've' suffix"
+        },
+        {
+          "type": "PIN_CODE",
+          "value": "110001",
+          "variant": "padded label"
+        }
+      ]
+    },
+    {
+      "file": "19_awkward_grouping.txt",
+      "planted": [
+        {
+          "type": "PHONE",
+          "value": "9876 543 210",
+          "variant": "phone split into 4+3+3 groups"
+        },
+        {
+          "type": "MOBILE_INTL",
+          "value": "(+91) 98765 43211",
+          "variant": "parenthesised country code"
+        },
+        {
+          "type": "PIN_CODE",
+          "value": "400 001",
+          "variant": "pincode with an inner space"
+        },
+        {
+          "type": "VEHICLE_REG",
+          "value": "MH 12 AB 1234",
+          "variant": "spaced registration"
+        }
+      ]
+    },
+    {
+      "file": "20_iso_dates.txt",
+      "planted": [
+        {
+          "type": "DOB",
+          "value": "1975-08-15",
+          "variant": "ISO date format"
+        },
+        {
+          "type": "DOB",
+          "value": "2024-01-09",
+          "variant": "ISO date, unlabelled"
+        },
+        {
+          "type": "EMAIL",
+          "value": "export.subject@example.invalid",
+          "variant": "canonical"
+        }
+      ]
+    }
+  ]
+}

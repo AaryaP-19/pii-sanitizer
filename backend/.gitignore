@@ -1,0 +1,11 @@
+.env
+*.db
+*.db-shm
+*.db-wal
+venv/
+__pycache__/
+uploads/
+
+# Raw internal API key written at first startup — never commit
+.internal_api_key
+.pytest_cache/

@@ -1,0 +1,120 @@
+{
+  "filename": "masked.csv",
+  "row_count": 10,
+  "quasi_identifiers": [
+    "age",
+    "pincode",
+    "gender",
+    "diagnosis"
+  ],
+  "quasi_identifier_source": "auto-detected",
+  "k_target": 5,
+  "before": {
+    "k": 2,
+    "unique_rows": 0,
+    "equivalence_classes": 4,
+    "rows_below_target": 10,
+    "flagged_rows": [
+      {
+        "row_index": 1,
+        "group_size": 2
+      },
+      {
+        "row_index": 3,
+        "group_size": 2
+      },
+      {
+        "row_index": 6,
+        "group_size": 2
+      },
+      {
+        "row_index": 8,
+        "group_size": 2
+      },
+      {
+        "row_index": 0,
+        "group_size": 3
+      },
+      {
+        "row_index": 2,
+        "group_size": 3
+      },
+      {
+        "row_index": 4,
+        "group_size": 3
+      },
+      {
+        "row_index": 5,
+        "group_size": 3
+      },
+      {
+        "row_index": 7,
+        "group_size": 3
+      },
+      {
+        "row_index": 9,
+        "group_size": 3
+      }
+    ]
+  },
+  "after": {
+    "k": 5,
+    "unique_rows": 0,
+    "equivalence_classes": 2,
+    "rows_below_target": 0,
+    "flagged_rows": []
+  },
+  "generalization_steps": [
+    {
+      "column": "gender",
+      "strategy": "suppress",
+      "level": 1,
+      "detail": "fully suppressed",
+      "values_changed": 10
+    }
+  ],
+  "columns_generalized": [],
+  "columns_suppressed": [
+    "gender"
+  ],
+  "column_risk": [
+    {
+      "column": "gender",
+      "distinct_values": 2,
+      "cardinality_ratio": 0.2,
+      "k_without_column": 5,
+      "risk_contribution": 3
+    },
+    {
+      "column": "age",
+      "distinct_values": 2,
+      "cardinality_ratio": 0.2,
+      "k_without_column": 2,
+      "risk_contribution": 0
+    },
+    {
+      "column": "diagnosis",
+      "distinct_values": 2,
+      "cardinality_ratio": 0.2,
+      "k_without_column": 2,
+      "risk_contribution": 0
+    },
+    {
+      "column": "pincode",
+      "distinct_values": 2,
+      "cardinality_ratio": 0.2,
+      "k_without_column": 2,
+      "risk_contribution": 0
+    }
+  ],
+  "values_changed": 10,
+  "total_values": 40,
+  "utility_loss": 0.25,
+  "suppressed_rows": 0,
+  "target_met": true,
+  "privacy_level": "k-anonymous",
+  "diversity": null,
+  "notes": [],
+  "module_min_k": 5,
+  "meets_module_threshold": true
+}

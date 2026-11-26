@@ -1,0 +1,5 @@
+Remittance Advice
+A/C No. 000123456789
+IFSC Code: HDFC0001234
+UPI: testsubject@okicici
+Transaction: TXN0000000000123

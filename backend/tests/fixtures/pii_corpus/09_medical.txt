@@ -1,0 +1,5 @@
+Clinical Summary
+Patient ID: PAT12345
+Medical Record: MRN-2024-5678
+Blood Group: O+ve
+Date of Birth: 15/08/1975

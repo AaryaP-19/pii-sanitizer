@@ -1,0 +1,5 @@
+Device Audit
+IP Address: 192.168.10.45
+MAC: 00:1A:2B:3C:4D:5E
+IMEI: 490154203237518
+Device ID: android-a1b2c3d4e5

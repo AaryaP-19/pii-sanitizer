@@ -1,0 +1,15 @@
+# Normalise line endings for text files; never touch binary files.
+* text=auto
+
+*.pdf   binary
+*.docx  binary
+*.doc   binary
+*.xlsx  binary
+*.xls   binary
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.ico   binary
+*.db    binary
+*.sqlite3 binary

@@ -1,0 +1,4 @@
+Biometric Template Store
+Fingerprint: fp_hash_0011223344
+Face Template: face_tmp_aabbccddee
+GPS: 28.6139, 77.2090

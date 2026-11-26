@@ -1,0 +1,4 @@
+Motor Policy
+Policy: LIC-123456789
+Vehicle Registration: MH12AB1234
+PIN Code: 400001

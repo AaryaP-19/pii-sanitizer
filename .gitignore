@@ -1,0 +1,79 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Secrets & environment — NEVER commit
+# ─────────────────────────────────────────────────────────────────────────────
+.env
+.env.*
+*.env
+!.env.example
+!**/.env.example
+
+# Raw internal API key written by the backend at first startup
+.internal_api_key
+**/.internal_api_key
+
+# Private keys / certificates / credential dumps
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials*.json
+service-account*.json
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Python
+# ─────────────────────────────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Node / React
+# ─────────────────────────────────────────────────────────────────────────────
+node_modules/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Local databases (contain user accounts, API-key hashes, audit logs)
+# ─────────────────────────────────────────────────────────────────────────────
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Uploaded originals & sanitized outputs (may contain real PII) / temp output
+# ─────────────────────────────────────────────────────────────────────────────
+uploads/
+tmp/
+temp/
+*.log
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Build artifacts
+# ─────────────────────────────────────────────────────────────────────────────
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Local editor / tool settings
+# ─────────────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

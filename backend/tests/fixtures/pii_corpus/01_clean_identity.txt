@@ -1,0 +1,7 @@
+Employee Identity Record
+Name: Test Subject One
+Aadhaar: 999999990019
+PAN: AAAAA0000A
+Date of Birth: 01/01/1990
+Email: subject.one@example.invalid
+Mobile: 9876543210

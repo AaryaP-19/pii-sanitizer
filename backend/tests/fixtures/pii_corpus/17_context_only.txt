@@ -1,0 +1,5 @@
+Intake Notes (values do not match any strict pattern)
+Aadhaar No: 1234 5678 9012
+A/C No. 44556677
+DOB: 14-Feb-1990
+Policy Number 998877

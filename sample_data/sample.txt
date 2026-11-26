@@ -1,0 +1,6 @@
+Sample document for PII Sanitizer demo.
+
+Contact: Rahul Sharma, 9876543210, rahul.sharma@example.com
+Aadhaar: 9999 4105 7058 | PAN: ABCDE1234F
+
+Address: 21 MG Road, Bangalore 560001.

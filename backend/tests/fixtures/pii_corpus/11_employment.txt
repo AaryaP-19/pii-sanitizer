@@ -1,0 +1,5 @@
+Payroll Record
+Employee ID: EMP-2024-0098
+Designation: Analyst
+Salary: Rs. 8,50,000
+TAN: AAAA12345A

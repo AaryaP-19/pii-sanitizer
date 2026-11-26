@@ -1,0 +1,14 @@
+patient_name,age,pincode,gender,blood_group,diagnosis
+Rahul Sharma,30,380001,F,O+,Hypertension
+Priya Patel,31,380001,M,O+,Diabetes
+Amit Kumar,32,380001,F,O+,Asthma
+Sneha Reddy,30,380001,M,O+,Hypertension
+Vikram Singh,31,380001,F,O+,Diabetes
+Neha Gupta,32,380001,M,O+,Asthma
+Arjun Nair,30,380001,F,O+,Hypertension
+Kavya Iyer,31,380001,M,O+,Diabetes
+Rohan Desai,32,380001,F,O+,Asthma
+Ananya Bose,30,380001,M,O+,Hypertension
+Karan Mehta,31,380001,F,O+,Diabetes
+Divya Rao,32,380001,M,O+,Asthma
+Ishaan Verma,71,560099,M,AB-,Rare Disorder
